@@ -1,0 +1,20 @@
+{
+  "model_type": "EfficientNetB0",
+  "metric": "Mean F1 Score",
+  "competition": "Plant Seedlings Classification",
+  "val_accuracy": "~0.92 (8 epochs)",
+  "classes": [
+    "Black-grass",
+    "Charlock",
+    "Cleavers",
+    "Common Chickweed",
+    "Common wheat",
+    "Fat Hen",
+    "Loose Silky-bent",
+    "Maize",
+    "Scentless Mayweed",
+    "Shepherds Purse",
+    "Small-flowered Cranesbill",
+    "Sugar beet"
+  ]
+}
